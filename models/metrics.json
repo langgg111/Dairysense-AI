@@ -1,0 +1,142 @@
+{
+  "dataset_source": "Kaggle - Country Delight Dairy Sales & Inventory Dataset (https://www.kaggle.com/datasets/shrutithakur13/dairy-sales-and-inventory-data)",
+  "dataset_file": "Country Delight Diary Sales and Inventory Dataset.csv",
+  "raw_shape": [
+    122983,
+    23
+  ],
+  "nodup_shape": [
+    122983,
+    23
+  ],
+  "clean_shape": [
+    122983,
+    15
+  ],
+  "num_features": 14,
+  "train_size": 98386,
+  "test_size": 24597,
+  "target_col": "Quantity Sold (liters/kg)",
+  "target_note": "Dibagi 2 kelas menggunakan median data latih: 191.13 (< median = Rendah, >= median = Tinggi)",
+  "median_threshold": 191.13160383639243,
+  "dropped_cols": [
+    "Product ID",
+    "Date",
+    "Production Date",
+    "Expiration Date",
+    "Approx. Total Revenue(INR)",
+    "Price per Unit (sold)",
+    "Quantity in Stock (liters/kg)",
+    "Reorder Quantity (liters/kg)"
+  ],
+  "class_dist_train": {
+    "Rendah": 49193,
+    "Tinggi": 49193
+  },
+  "model_sizes_mb": {
+    "rf_tuned_mb": 6.99,
+    "fnn_mb": 0.1
+  },
+  "models": {
+    "rf_baseline": {
+      "accuracy": 0.7328129446680489,
+      "precision": 0.7316311829678246,
+      "recall": 0.7395631067961165,
+      "f1": 0.7355757624527239,
+      "confusion_matrix": [
+        [
+          8884,
+          3353
+        ],
+        [
+          3219,
+          9141
+        ]
+      ],
+      "train_time_sec": 1.84
+    },
+    "rf_tuned": {
+      "accuracy": 0.7340326056023092,
+      "precision": 0.7355084196891192,
+      "recall": 0.735032362459547,
+      "f1": 0.7352703140174813,
+      "confusion_matrix": [
+        [
+          8970,
+          3267
+        ],
+        [
+          3275,
+          9085
+        ]
+      ],
+      "train_time_sec": 31.72,
+      "best_params": {
+        "model__n_estimators": "100",
+        "model__min_samples_split": "10",
+        "model__min_samples_leaf": "5",
+        "model__max_depth": "14"
+      }
+    },
+    "fnn": {
+      "accuracy": 0.7336260519575558,
+      "precision": 0.7405168129865828,
+      "recall": 0.7233818770226538,
+      "f1": 0.7318490627813702,
+      "confusion_matrix": [
+        [
+          9104,
+          3133
+        ],
+        [
+          3419,
+          8941
+        ]
+      ],
+      "train_time_sec": 7.03,
+      "epochs_trained": 10
+    }
+  },
+  "top_features": [
+    {
+      "feature": "Quantity (liters/kg)",
+      "importance": 0.5325054910323012
+    },
+    {
+      "feature": "Total Value",
+      "importance": 0.2655345871352529
+    },
+    {
+      "feature": "Price per Unit",
+      "importance": 0.04724557349395904
+    },
+    {
+      "feature": "Total Land Area (acres)",
+      "importance": 0.02188957626349315
+    },
+    {
+      "feature": "Number of Cows",
+      "importance": 0.01990646483166467
+    },
+    {
+      "feature": "Shelf Life (days)",
+      "importance": 0.019681538295086818
+    },
+    {
+      "feature": "Minimum Stock Threshold (liters/kg)",
+      "importance": 0.01906229247351521
+    },
+    {
+      "feature": "Sales Channel_Retail",
+      "importance": 0.0025234971397625596
+    },
+    {
+      "feature": "Storage Condition_Refrigerated",
+      "importance": 0.0025203217836070094
+    },
+    {
+      "feature": "Sales Channel_Online",
+      "importance": 0.0023616539111289193
+    }
+  ]
+}

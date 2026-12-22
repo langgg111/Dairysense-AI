@@ -1,0 +1,225 @@
+{
+  "numeric_cols": [
+    "Total Land Area (acres)",
+    "Number of Cows",
+    "Quantity (liters/kg)",
+    "Price per Unit",
+    "Total Value",
+    "Shelf Life (days)",
+    "Minimum Stock Threshold (liters/kg)"
+  ],
+  "categorical_cols": [
+    "Location",
+    "Farm Size",
+    "Product Name",
+    "Brand",
+    "Storage Condition",
+    "Customer Location",
+    "Sales Channel"
+  ],
+  "all_cols": [
+    "Location",
+    "Total Land Area (acres)",
+    "Number of Cows",
+    "Farm Size",
+    "Product Name",
+    "Brand",
+    "Quantity (liters/kg)",
+    "Price per Unit",
+    "Total Value",
+    "Shelf Life (days)",
+    "Storage Condition",
+    "Customer Location",
+    "Sales Channel",
+    "Minimum Stock Threshold (liters/kg)"
+  ],
+  "fields": {
+    "Total Land Area (acres)": {
+      "type": "numeric",
+      "min": 10.170000000000016,
+      "max": 999.53,
+      "median": 510.78595393653507,
+      "is_int": false
+    },
+    "Number of Cows": {
+      "type": "numeric",
+      "min": 10.0,
+      "max": 100.0,
+      "median": 54.93217343629669,
+      "is_int": false
+    },
+    "Quantity (liters/kg)": {
+      "type": "numeric",
+      "min": 1.169999999999959,
+      "max": 999.93,
+      "median": 498.9041173155572,
+      "is_int": false
+    },
+    "Price per Unit": {
+      "type": "numeric",
+      "min": 10.030000000000001,
+      "max": 99.99,
+      "median": 54.45952329995425,
+      "is_int": false
+    },
+    "Total Value": {
+      "type": "numeric",
+      "min": 42.51650000000518,
+      "max": 99036.3696,
+      "median": 22044.04276692124,
+      "is_int": false
+    },
+    "Shelf Life (days)": {
+      "type": "numeric",
+      "min": 1.0,
+      "max": 150.0,
+      "median": 20.528330776065097,
+      "is_int": false
+    },
+    "Minimum Stock Threshold (liters/kg)": {
+      "type": "numeric",
+      "min": 10.020000000000003,
+      "max": 99.99,
+      "median": 56.44482570514424,
+      "is_int": false
+    },
+    "Location": {
+      "type": "categorical",
+      "options": [
+        "Bihar",
+        "Chandigarh",
+        "Delhi",
+        "Gujarat",
+        "Haryana",
+        "Jharkhand",
+        "Karnataka",
+        "Kerala",
+        "Madhya Pradesh",
+        "Maharashtra",
+        "Rajasthan",
+        "Tamil Nadu",
+        "Telangana",
+        "Uttar Pradesh",
+        "West Bengal"
+      ],
+      "default": "Delhi"
+    },
+    "Farm Size": {
+      "type": "categorical",
+      "options": [
+        "Large",
+        "Medium",
+        "Small"
+      ],
+      "default": "Medium"
+    },
+    "Product Name": {
+      "type": "categorical",
+      "options": [
+        "Butter",
+        "Buttermilk",
+        "Cheese",
+        "Curd",
+        "Ghee",
+        "Ice Cream",
+        "Lassi",
+        "Milk",
+        "Paneer",
+        "Yogurt"
+      ],
+      "default": "Curd"
+    },
+    "Brand": {
+      "type": "categorical",
+      "options": [
+        "Amul",
+        "Britannia Industries",
+        "Dodla Dairy",
+        "Dynamix Dairies",
+        "Mother Dairy",
+        "Palle2patnam",
+        "Parag Milk Foods",
+        "Passion Cheese",
+        "Raj",
+        "Sudha",
+        "Warana"
+      ],
+      "default": "Amul"
+    },
+    "Storage Condition": {
+      "type": "categorical",
+      "options": [
+        "Ambient",
+        "Frozen",
+        "Polythene Packet",
+        "Refrigerated",
+        "Tetra Pack"
+      ],
+      "default": "Refrigerated"
+    },
+    "Customer Location": {
+      "type": "categorical",
+      "options": [
+        "Bihar",
+        "Chandigarh",
+        "Delhi",
+        "Gujarat",
+        "Haryana",
+        "Jharkhand",
+        "Karnataka",
+        "Kerala",
+        "Madhya Pradesh",
+        "Maharashtra",
+        "Rajasthan",
+        "Tamil Nadu",
+        "Telangana",
+        "Uttar Pradesh",
+        "West Bengal"
+      ],
+      "default": "Delhi"
+    },
+    "Sales Channel": {
+      "type": "categorical",
+      "options": [
+        "Online",
+        "Retail",
+        "Wholesale"
+      ],
+      "default": "Retail"
+    }
+  },
+  "presets": {
+    "Rendah": {
+      "Total Land Area (acres)": 520.62,
+      "Number of Cows": 54.7,
+      "Quantity (liters/kg)": 308.4,
+      "Price per Unit": 54.42,
+      "Total Value": 13901.34,
+      "Shelf Life (days)": 20.45,
+      "Minimum Stock Threshold (liters/kg)": 56.43,
+      "Location": "Delhi",
+      "Farm Size": "Medium",
+      "Product Name": "Curd",
+      "Brand": "Amul",
+      "Storage Condition": "Refrigerated",
+      "Customer Location": "Delhi",
+      "Sales Channel": "Retail"
+    },
+    "Tinggi": {
+      "Total Land Area (acres)": 501.3,
+      "Number of Cows": 55.16,
+      "Quantity (liters/kg)": 695.27,
+      "Price per Unit": 54.52,
+      "Total Value": 32954.41,
+      "Shelf Life (days)": 20.59,
+      "Minimum Stock Threshold (liters/kg)": 56.46,
+      "Location": "Delhi",
+      "Farm Size": "Large",
+      "Product Name": "Curd",
+      "Brand": "Amul",
+      "Storage Condition": "Refrigerated",
+      "Customer Location": "Delhi",
+      "Sales Channel": "Retail"
+    }
+  }
+}
