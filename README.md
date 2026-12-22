@@ -2,7 +2,7 @@
 
 **DairySense AI** adalah aplikasi web berbasis *Machine Learning* (**Random Forest**) dan *Deep Learning* (**Feedforward Neural Network / FNN**) data tabular untuk mengklasifikasikan tingkat penjualan produk susu peternakan—**Rendah** dan **Tinggi**—berdasarkan karakteristik produksi, skala peternakan, harga, dan kondisi penyimpanan.
 
-- 🔗 **Live Demo:** [dairysense-ai-uydsnenyrbjmsbuhurfgcb.streamlit.app](https://dairysense-ai-uydsnenyrbjmsbuhurfgcb.streamlit.app)
+- 🔗 **Aplikasi Web:** [dairysense-ai-uydsnenyrbjmsbuhurfgcb.streamlit.app](https://dairysense-ai-uydsnenyrbjmsbuhurfgcb.streamlit.app)
 - 📊 **Dataset Kaggle:** [shrutithakur13/dairy-sales-and-inventory-data](https://www.kaggle.com/datasets/shrutithakur13/dairy-sales-and-inventory-data)
 
 ---
